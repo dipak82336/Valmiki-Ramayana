@@ -1,0 +1,5 @@
+
+# Auto-generated script files
+__pycache__/
+extracted_shlokas.json
+test_generate.py
